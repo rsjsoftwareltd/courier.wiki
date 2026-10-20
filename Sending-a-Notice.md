@@ -1,0 +1,100 @@
+# Sending a notice
+
+Everything about writing a notice, previewing it, sending it and following what happens next. The page names are the ones in
+the console's left-hand menu: **New notice**, **History** and **Endpoints**.
+
+Remember that Courier makes no emergency-delivery promise, and that a notice shown on a screen has been *displayed*, not
+necessarily *read*.
+
+## Who can send
+
+Today sending is for **administrators**. A **sender** account can sign in, sees the New notice form read-only with a line saying
+so, and sees only their own history. Assigning audiences to senders comes later.
+
+## The New notice form
+
+1. **Send to.** Choose **Computers** (tick the computers, with a filter box, **Select all** and **Clear**) or **People** (type
+   usernames, and optionally Active Directory groups). [Audiences](Audiences) covers both.
+2. **Title and message.** Plain text. The form shows how much of the message you have used. Take care over anything you
+   would not want a whole room to read: a notice on a screen can be seen by whoever is using that computer.
+3. **Expires after.** 15 minutes, 1 hour (the default), 4 hours, **End of today**, 1 day, or **Custom** minutes. The form
+   tells you the longest allowed. A length counts from the moment you send; **End of today** is a fixed moment, worked out
+   when you open the preview.
+4. **Preview...** Nothing is sent from this form. The preview does the sending.
+
+The form keeps what you have written if you go to another page and back. **Start from a template** (when your administrator
+has made some) fills in the title, message and expiry; you can change anything before you preview, and it asks before replacing
+text you have already written.
+
+## The preview
+
+The preview dialog shows:
+
+- **The notice** as the computer will show it. If your school has a name or logo set, it shows above the notice here; it is
+  *not* shown in the notice window on the computers yet, and the preview says so.
+- **Goes to:** who it reaches in words -- the computers by name, or the people and how many computers each is signed in on.
+- **Closes:** the exact local time it will close, kept current while the preview is open. Anyone who has not acknowledged it by
+  then will not see it again.
+- **Warnings.** A computer without the Courier module cannot show the notice until you enable Courier on it (a link opens
+  Endpoints). A computer that is offline collects the notice when it comes back, as long as that is before the notice closes.
+  A person no computer has reported signed in yet gets the notice when an enrolled computer reports them, as long as that is
+  before it closes.
+
+The Send button at the bottom says how many computers it goes to. Pressing it asks the server to work out who the notice reaches
+**once more**. If that is not what the preview showed (a computer went offline, an enrolment changed, a group's members
+moved), the preview updates, says what changed, and you press Send a **second** time. **Back to editing** has the focus when the
+preview opens, so the irreversible choice is one deliberate move away.
+
+### If an answer goes missing
+
+If the network drops or the page closes while a notice is being sent, Courier does not guess. Previewing the same notice again
+asks the server whether the earlier send made a notice, and offers to open it, or to send it again as a new one. Sending the
+same notice twice by accident is prevented: repeating a send carries the same request key.
+
+## Results
+
+After you send, you land on the notice's **Results** page: its text, six counts, and a row for every copy handed out, with the
+time of each step.
+
+| State | What it means |
+|---|---|
+| Waiting | Not collected by the computer yet |
+| Received | Collected, not on screen yet |
+| Displayed | On screen, not acknowledged. Does not mean read |
+| Acknowledged | Someone acknowledged it |
+| Expired | Closed at the deadline without an acknowledgement |
+| Failed | The computer could not show it, or Courier was removed from it first |
+
+The page refreshes itself every few seconds while the notice is open. After it closes it keeps looking more slowly for a while,
+because a computer can still report an acknowledgement made before the deadline, then stops and says when it last looked
+(there is a **Refresh** link). **Expired never means acknowledged**, and an acknowledgement that arrived after the deadline is
+labelled as such. **Download CSV** saves the results.
+
+A Failed row gives the reason the computer reported, in plain words.
+
+## History
+
+**History** lists the newest 100 notices, newest first: when it was sent, its title, who it went to, how far it got ("2 of 3
+acknowledged"), when it expires and who sent it. A row opens that notice's Results. Administrators see everyone's notices;
+senders see their own. **Download CSV** saves that same list, so it holds at most the newest 100, never the older ones; when
+it is cut off, the file says so. Older notices are not shown or exported, but they are kept for the period the school chose, a year by
+default, and deleted once a day after that -- see Settings below.
+
+## Settings an administrator can use
+
+- **Users** -- add accounts, change roles, reset passwords, disable or remove accounts.
+- **Directory** -- the read-only Active Directory account and the OU limit ([Audiences](Audiences)).
+- **Retention** -- how long History is kept. It is counted from when each notice closed, and is separate from a notice's
+  expiry. Shortening the period deletes the older notices straight away.
+- **Templates** -- wording you reuse: a name that only you see, a title, a message and an optional default expiry. Anyone who
+  can send can start from one; nothing is ever sent without a preview.
+- **Branding** -- your school's name and a PNG or JPEG logo, shown in the console's top bar and in the preview. The console
+  tells you the size limits when you choose a file.
+- **Appearance** and **About** are open to everyone: a theme (Light, Dark, Slate or Forest), your own password, and the version.
+
+## Endpoints
+
+**Endpoints** is for administrators. It lists the computers that have checked in -- who is signed in, whether they have the
+Courier module, when they were last seen, online or offline -- with **Send a notice** beside each. **Reset machine key** gives a
+computer a new key at its next check-in, for a computer that has been rebuilt. The **Connection secret** card shows, hides and
+rotates the secret your computers present; rotating it means every computer using the old one must be enrolled again.
