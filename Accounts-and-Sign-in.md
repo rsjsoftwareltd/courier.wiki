@@ -12,8 +12,7 @@ The first account is made in the browser on the server itself, once, when Courie
 
 - **Administrator** -- can send notices, sees everyone's history, and manages users, templates, branding, retention, the directory
   and updates.
-- **Sender** -- meant to send notices and to see their own history only. Today sending is for administrators until audiences can
-  be assigned to senders, so a sender sees the form read-only.
+- **Sender** -- sees their own history only. Senders can send only to the audiences an administrator gives them.
 
 Courier will not let you remove, disable or demote the last administrator, so there is always someone who can reach the settings.
 

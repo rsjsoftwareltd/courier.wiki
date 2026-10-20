@@ -8,8 +8,10 @@ necessarily *read*.
 
 ## Who can send
 
-Today sending is for **administrators**. A **sender** account can sign in, sees the New notice form read-only with a line saying
-so, and sees only their own history. Assigning audiences to senders comes later.
+**Administrators** can send to any computers or people. **Senders** can send only to the audiences an administrator gives them (under
+**Settings -> Audiences**), and see only their own history. A notice that reaches more than 25 computers or 50 people needs the sender
+to type the number to confirm; an administrator can change those numbers, and can switch on a daily limit, under **Settings ->
+Sending**.
 
 ## The New notice form
 

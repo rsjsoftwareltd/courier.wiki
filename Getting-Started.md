@@ -103,9 +103,8 @@ people.
 ## Accounts
 
 Under **Settings -> Users**, administrators add accounts. There are two roles. An **administrator** can send notices, sees
-everyone's history, and manages users, templates, branding, retention and the directory. A **sender** is meant to send notices
-and see their own history only; today sending is for administrators until audiences can be assigned to senders, so a sender
-sees the form read-only. Courier will not let you remove the last administrator.
+everyone's history, and manages users, templates, branding, retention and the directory. A **sender** sees their own history
+only, and can send only to the audiences an administrator gives them. Courier will not let you remove the last administrator.
 
 ## Keeping Courier up to date
 

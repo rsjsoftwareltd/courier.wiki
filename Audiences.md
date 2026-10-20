@@ -79,6 +79,7 @@ for a fresh preview.
 
 ### What is not built
 
-Choosing audiences for sender accounts, sending to a group of computers, people from another domain (they are refused, not
+Sending to a group of computers taken from Active Directory (an administrator can save a list of enrolled computers as an audience under
+**Settings -> Audiences**), people from another domain (they are refused, not
 guessed), members of a group only through their primary group (for example Domain Users), and signing in to Courier with an
 Active Directory account.
