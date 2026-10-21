@@ -25,6 +25,16 @@ the program files and starts it again. Your data folder is not touched. Take a c
 Whichever way it happens, Courier will not install an installer whose checksum does not match the one published with the
 release, and will not install an older version than the one running.
 
+## Update channel
+
+**Settings -> Updates -> Update channel** chooses where the check looks:
+
+- **Stable (default)** -- public releases.
+- **Beta** -- try new features before the public release. Beta builds are tested by RSJ Software but may still have rough edges.
+  You are also offered every public release as it comes out. Switching back to Stable never installs an older version: the server
+  stays on the beta it has until a newer public release arrives. Beta needs no token.
+- **Alpha** -- private development builds. These need a read-only GitHub token from RSJ Software.
+
 ## Where updates are read from
 
 Today the tab reads from a private build channel and needs a read-only token, so with a public release **run the installer by
