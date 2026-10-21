@@ -23,6 +23,8 @@ continue.
 - **Use the right address:** `https://localhost:8445` (https, port 8445). The Start menu's **Courier -> Open Console** opens it.
 - **Is the service running?** Check the **Courier** service is started (`services.msc`, or `sc query Courier`). The Start menu
   also has **Stop Service**, which asks for administrator approval; start the service again from `services.msc`.
+  If the service stops by itself, Windows starts it again after 5 seconds, then 30 seconds, then 2 minutes (the installer sets this); a
+  service that you stopped yourself stays stopped.
 - **Is something else using port 8445?** Courier logs "Cannot listen on port" and stops. Find the other application and move
   it; do not change the firewall to get round it.
 
