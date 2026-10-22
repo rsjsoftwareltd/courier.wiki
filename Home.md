@@ -20,7 +20,7 @@ not, and Courier makes no promise about emergency delivery -- please read those 
 - [Updates](Updates) -- moving to a newer version, and the Updates tab
 - [Troubleshooting](Troubleshooting) -- common problems and what to check
 - [Releases](https://github.com/rsjsoftwareltd/courier/releases) -- download the latest version
-- [Discussions](https://github.com/orgs/rsjsoftwareltd/discussions) -- questions and ideas, in RSJ Software's shared space (opening soon); report problems as [Issues](https://github.com/rsjsoftwareltd/courier/issues)
+- [Discussions](https://github.com/orgs/rsjsoftwareltd/discussions/categories/courier) -- questions and ideas, in RSJ Software's shared space; report problems as [Issues](https://github.com/rsjsoftwareltd/courier/issues)
 
 ## About
 

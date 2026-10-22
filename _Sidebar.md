@@ -17,5 +17,5 @@
 ---
 
 - [Releases](https://github.com/rsjsoftwareltd/courier/releases)
-- [Discussions](https://github.com/orgs/rsjsoftwareltd/discussions)
+- [Discussions](https://github.com/orgs/rsjsoftwareltd/discussions/categories/courier)
 - [Issues](https://github.com/rsjsoftwareltd/courier/issues)

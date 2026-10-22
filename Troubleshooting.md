@@ -1,7 +1,7 @@
 # Troubleshooting
 
 Common problems and what to check. If something here does not cover it, ask in
-RSJ Software's shared [Discussions](https://github.com/orgs/rsjsoftwareltd/discussions) (opening soon), or report a problem as an
+RSJ Software's shared [Discussions](https://github.com/orgs/rsjsoftwareltd/discussions/categories/courier), or report a problem as an
 [Issue](https://github.com/rsjsoftwareltd/courier/issues).
 
 Courier is new, and some of its paths have not been proven on real machines yet (see [Getting Started](Getting-Started)). If
