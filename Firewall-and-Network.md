@@ -11,9 +11,11 @@ Nothing needs to be reachable from the internet.
 
 - **The RSJ Agent on each computer -> the Courier server**, over HTTPS on TCP 8445. The agent checks in, waits for notices and
   sends receipts back. The server never opens a connection to a computer.
-- **The console -> the server itself.** The console answers only on the server: choose **Courier -> Open Console** from the
-  Start menu there, which opens `https://localhost:8445`. A browser on another computer is refused, by design, even if it can
-  reach the port, so the firewall rule is for the agents, not for people.
+- **People -> the console.** Use the console from any computer on your network: open `https://<server name or address>:8445`
+  and sign in. It is the same port the agents use, so the same firewall rule covers it. The first administrator account can only
+  be created on the server itself (**Courier -> Open Console** in the Start menu there). To limit the console to certain
+  computers, list their addresses under **Settings -> Access**; the RSJ Agents are not affected by that list. Do not make the
+  console reachable from the internet.
 - **The Courier server -> your Active Directory**, only if you set up a directory account for group audiences (see
   [Audiences](Audiences)). It connects to the domain controller you name, or finds one, and only reads.
 - **The Courier server -> GitHub**, only for updates, and only when an administrator asks or has turned on automatic updates

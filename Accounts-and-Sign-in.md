@@ -32,4 +32,7 @@ out ends the session at once.
 ## Not here yet
 
 Signing in to Courier with an Active Directory account, two-factor sign-in, and sign-in shared across RSJ products are not built.
+From another computer, open `https://<server name or address>:8445` and sign in as usual; five wrong passwords lock that computer out
+of signing in for a minute. Administrators can limit the console to certain addresses under **Settings -> Access**.
+
 If every administrator is lost, [Backup and Restore](Backup-and-Restore) has the recovery command.

@@ -17,10 +17,12 @@ continue.
 
 ### The console will not open
 
-- **Open it on the server itself.** The console answers the computer Courier is installed on and no other; from any other
-  computer you get "The console accepts connections from this computer only". That is deliberate. Only the RSJ Agents on your
-  computers talk to Courier over the network.
-- **Use the right address:** `https://localhost:8445` (https, port 8445). The Start menu's **Courier -> Open Console** opens it.
+- **Use the right address:** `https://localhost:8445` on the server, or `https://<server name or address>:8445` from another
+  computer on your network (https, port 8445). The server's name or address must be one it knows itself by; a different name
+  (for example a DNS alias) is refused. The Start menu's **Courier -> Open Console** opens it on the server.
+- **"The console is not available from this address".** An administrator has limited the console to certain computers under
+  **Settings -> Access**. Open the console on the server (that always works) and add the computer's address, or clear the list.
+- **"Too many attempts. Try again in a minute."** Five wrong passwords from one computer lock that computer out of signing in for a minute.
 - **Is the service running?** Check the **Courier** service is started (`services.msc`, or `sc query Courier`). The Start menu
   also has **Stop Service**, which asks for administrator approval; start the service again from `services.msc`.
   If the service stops by itself, Windows starts it again after 5 seconds, then 30 seconds, then 2 minutes (the installer sets this); a
