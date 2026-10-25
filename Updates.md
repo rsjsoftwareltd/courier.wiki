@@ -29,8 +29,8 @@ release, and will not install an older version than the one running.
 
 **Settings -> Updates -> Update channel** chooses where the check looks:
 
-- **Stable (default)** -- public releases.
-- **Beta** -- try new features before the public release. Beta builds are tested by RSJ Software but may still have rough edges.
+- **Stable** -- public releases. It becomes the default when the first public release is out.
+- **Beta (default for now)** -- try new features before the public release. Beta builds are tested by RSJ Software but may still have rough edges.
   You are also offered every public release as it comes out. Switching back to Stable never installs an older version: the server
   stays on the beta it has until a newer public release arrives. Beta needs no token.
 - **Alpha** -- private development builds. These need a read-only GitHub token from RSJ Software.
