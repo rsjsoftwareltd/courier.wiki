@@ -65,7 +65,7 @@ time of each step.
 | Displayed | On screen, not acknowledged. Does not mean read |
 | Acknowledged | Someone acknowledged it |
 | Expired | Closed at the deadline without an acknowledgement |
-| Failed | The computer could not show it, or Courier was removed from it first |
+| Failed | The computer could not show it, or the Courier module was removed first |
 
 The page refreshes itself every few seconds while the notice is open. After it closes it keeps looking more slowly for a while,
 because a computer can still report an acknowledgement made before the deadline, then stops and says when it last looked
