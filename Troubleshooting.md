@@ -106,9 +106,17 @@ every group lookup). Check the account can sign in to the domain from the server
 
 ## Logs and updating
 
+### Collect logs for support
+
+An administrator can open **Settings -> Logs**. It shows the latest lines of Courier's log, with credentials, names and
+addresses removed, and **Collect logs for support** downloads a single .zip for a support request: the version, the
+environment, your settings with secrets masked, counts of what the database holds and recent log lines. It is built on the
+server and saved to the computer you are using; nothing is sent anywhere automatically. The removal of sensitive details is
+best-effort, so open the .zip and check it before you share it.
+
 ### Where are the logs?
 
-In `C:\ProgramData\RSJ Software\Courier\Data\logs`: `courier.log` (and its rotated copies) holds startup, port conflicts and
+In `C:\ProgramData\RSJ Software\Courier\Data\logs`: `courier.log` (one file a day, kept for seven days) holds startup, port conflicts and
 errors; the `shawl_for_Courier` logs hold the service wrapper's output. That folder is limited to Administrators, SYSTEM and
 Local Service, so use an elevated PowerShell window if Explorer refuses. The installer's own log from the latest service
 set-up is `service-install.log` in the `update-state` folder under the program folder. Check any file before you share it: they

@@ -12,7 +12,7 @@ Courier also backs its database up for itself every night, and can make a passwo
 - **`certs`** -- the certificate Courier made for HTTPS, and its key.
 - **`branding`** -- your school's logo, if you added one.
 - **`backups`** -- the nightly database backups (below).
-- **`logs`** -- the service's log. Useful when asking for help; not needed to restore.
+- **`logs`** -- the service's log. Useful when asking for help (**Settings -> Logs** shows it and can collect a support .zip); not needed to restore.
 - **`updates`** -- an installer downloaded by Update now, kept only until it is used.
 
 Some things in the database are encrypted for this server's Windows identity: the connection secret, the Active Directory

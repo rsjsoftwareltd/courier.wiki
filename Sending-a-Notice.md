@@ -90,9 +90,13 @@ default, and deleted once a day after that -- see Settings below.
   expiry. Shortening the period deletes the older notices straight away.
 - **Templates** -- wording you reuse: a name that only you see, a title, a message and an optional default expiry. Anyone who
   can send can start from one; nothing is ever sent without a preview.
-- **Branding** -- your school's name and a PNG or JPEG logo, shown in the console's top bar and in the preview. The console
+- **School** -- your school's name and a PNG or JPEG logo, shown in the console's top bar and in the preview. The console
   tells you the size limits when you choose a file.
-- **Appearance** and **About** are open to everyone: a theme (Light, Dark, Slate or Forest), your own password, and the version.
+- **Logs** -- the latest lines of Courier's log, and **Collect logs for support**, which downloads a diagnostics .zip (see
+  [Troubleshooting](Troubleshooting)).
+- **Appearance** and **About** are open to everyone: **Appearance** is where you pick a theme (Light, Dark, Slate or Forest,
+  each shown as a small picture) and, for administrators, the school's colour; **About** shows the version and links to the
+  documentation, discussions, release notes and problem reports. Your own password is changed under **Users**, not Appearance.
 
 ## Endpoints
 

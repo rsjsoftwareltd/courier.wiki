@@ -10,7 +10,7 @@ The first account is made in the browser on the server itself, once, when Courie
 
 ## Roles
 
-- **Administrator** -- can send notices, sees everyone's history, and manages users, templates, branding, retention, the directory
+- **Administrator** -- can send notices, sees everyone's history, and manages users, templates, the school name and logo, retention, the directory
   and updates.
 - **Sender** -- sees their own history only. Senders can send only to the audiences an administrator gives them.
 
@@ -21,8 +21,8 @@ Courier will not let you remove, disable or demote the last administrator, so th
 **Settings -> Users** lets an administrator add accounts, change a role, **Reset password**, **Disable** or **Remove** an account.
 A password reset, a disable or a removal signs that person out everywhere at once.
 
-Everyone can change their own password under **Settings -> Appearance**; it asks for the current one first and keeps only the
-session in use. Passwords are at least ten characters.
+Everyone can change their own password under **Settings -> Users** (the **Change your password** form at the foot of the page);
+it asks for the current one first and keeps only the session in use. Passwords are at least ten characters.
 
 ## Signing in and out
 
