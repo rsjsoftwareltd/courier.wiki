@@ -43,7 +43,7 @@ administrator can reset it under **General Settings -> Users**; the person is si
 
 ## Computers
 
-### A computer does not appear on Endpoints
+### A computer does not appear under Registered
 
 - Did you run `Deploy-RSJAgent-Courier.ps1` from an **elevated** PowerShell window? It installs the RSJ Agent and enrols it, and
   exits with an error if the agent's configuration does not then hold a Courier section. If the agent came from Groundskeeper or

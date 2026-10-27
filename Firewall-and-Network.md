@@ -36,7 +36,7 @@ working when the certificate is renewed with the same key.
 
 ## Checking it from a computer
 
-On a computer that cannot be enrolled or does not appear on **Endpoints**, in PowerShell:
+On a computer that cannot be enrolled or does not appear under **Agent Settings, Devices, Registered**, in PowerShell:
 
 ```powershell
 Test-NetConnection courier-server -Port 8445

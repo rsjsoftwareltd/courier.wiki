@@ -77,7 +77,7 @@ That is for recovery only, and it refuses to replace an account that exists.
 Already have the RSJ Agent from Groundskeeper or Caretaker? `Enrol-Courier.ps1` (in the Courier program folder) adds Courier to it
 without reinstalling, as before.
 
-The computer appears on the **Endpoints** page shortly afterwards, under **Computers**. Do this on one computer first.
+The computer appears under **Agent Settings**, **Devices**, **Registered** shortly afterwards. Do this on one computer first.
 
 ## Step 5 -- Enable Courier on it
 
@@ -90,7 +90,7 @@ touched. **Remove Courier** on the same tab takes the module off a computer agai
 
 1. Open **New notice**.
 2. Under **Send to**, leave **Computers** selected and tick your computer. (Or choose **Send a notice** beside it on
-   Endpoints, which ticks it for you.)
+   **Agent Settings**, **Devices**, **Registered**, which ticks it for you.)
 3. Give the notice a title and a message, and leave **Expires after** at one hour.
 4. Choose **Preview...**. Check how the notice will look, who it reaches and when it closes, then choose the Send button at
    the bottom of the preview (its label says how many computers it goes to).

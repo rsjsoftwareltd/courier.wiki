@@ -1,7 +1,7 @@
 # Sending a notice
 
 Everything about writing a notice, previewing it, sending it and following what happens next. The page names are the ones in
-the console's left-hand menu: **New notice**, **History** and **Endpoints**.
+the console's left-hand menu: **New notice** and **History**.
 
 Remember that Courier makes no emergency-delivery promise, and that a notice shown on a screen has been *displayed*, not
 necessarily *read*.
@@ -102,20 +102,17 @@ School, Appearance, Activity, About). An address you bookmarked for a tab, such 
   each shown as a small picture) and, for administrators, the school's colour; **About** shows the version and links to the
   documentation, discussions, release notes and problem reports. Your own password is changed under **Users**, not Appearance.
 
-## Endpoints
-
-**Endpoints** is for administrators. It lists the computers that have checked in -- who is signed in, whether they have the
-Courier module, when they were last seen, online or offline -- with **Send a notice** beside each. **Reset machine key** gives a
-computer a new key at its next check-in, for a computer that has been rebuilt.
-
 ## Agent Settings
 
 **Agent Settings** is for administrators and is where the RSJ Agent gets onto your computers. **Deploy** has the
 **Connection secret** (shows, hides and rotates the secret your computers present; rotating it means every computer using the
 old one must be enrolled again), **Deploy the RSJ Agent** (the script) and **Find computers in Active Directory**, whose **Run AD
 discovery** button searches the directory with the read-only account saved under **Message Settings -> Directory** (only your
-school's OUs if you limited Courier to them there; computers that have not signed in for 30 days are left out). **Devices** lists
-what it found that has no RSJ Agent yet: **Unregistered**, **Unreachable** (a push could not reach it, with the reason) and
+school's OUs if you limited Courier to them there; computers that have not signed in for 30 days are left out). **Devices** starts with
+**Registered**: the computers that have the RSJ Agent and have checked in -- who is signed in, whether they have the Courier
+module, when they were last seen, online or offline -- with **Send a notice** beside each. **Reset machine key** gives a computer
+a new key at its next check-in, for a computer that has been rebuilt. The other lists are what it found that has no RSJ Agent
+yet: **Unregistered**, **Unreachable** (a push could not reach it, with the reason) and
 **Excluded** (left out on purpose; **Restore** puts it back). Tick computers and choose **Deploy selected** to push the RSJ Agent
 to them over WinRM with a Windows administrator account typed for that one deployment, which Courier never saves or logs. WinRM is
 off by default on Windows 10 and 11 clients, so for those use the script. **Courier module** switches Courier on, or off, for the
