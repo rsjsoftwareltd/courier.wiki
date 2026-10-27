@@ -21,7 +21,7 @@ continue.
   computer on your network (https, port 8445). The server's name or address must be one it knows itself by; a different name
   (for example a DNS alias) is refused. The Start menu's **Courier -> Open Console** opens it on the server.
 - **"The console is not available from this address".** An administrator has limited the console to certain computers under
-  **Settings -> Access**. Open the console on the server (that always works) and add the computer's address, or clear the list.
+  **General Settings -> Access**. Open the console on the server (that always works) and add the computer's address, or clear the list.
 - **"Too many attempts. Try again in a minute."** Five wrong passwords from one computer lock that computer out of signing in for a minute.
 - **Is the service running?** Check the **Courier** service is started (`services.msc`, or `sc query Courier`). The Start menu
   also has **Stop Service**, which asks for administrator approval; start the service again from `services.msc`.
@@ -39,7 +39,7 @@ ordinary sign-in. If every account has been lost, run `Courier.exe --setup-admin
 ### I am locked out, or forgot my password
 
 After several wrong passwords from one address Courier asks you to try again in a minute. If you have forgotten the password, an
-administrator can reset it under **Settings -> Users**; the person is signed out everywhere and signs in with the new one.
+administrator can reset it under **General Settings -> Users**; the person is signed out everywhere and signs in with the new one.
 
 ## Computers
 
@@ -51,12 +51,18 @@ administrator can reset it under **Settings -> Users**; the person is signed out
   installed.
 - **Can the computer reach the server on TCP port 8445?** If you unticked the firewall option at install, add an inbound rule
   for TCP 8445 yourself. Check the server's name resolves from the computer.
-- **Did you use the current connection secret?** Rotating the secret on Endpoints means every computer enrolled with the old
+- **Did you use the current connection secret?** Rotating the secret on Agent Settings (Deploy) means every computer enrolled with the old
   one must be enrolled again. A computer that was rebuilt can be given a new key with **Reset machine key**.
+
+### Deploy selected says it could not reach a computer
+
+The computer is shown under **Agent Settings -> Devices -> Unreachable** with the reason. WinRM is switched off on Windows 10 and
+11 computers until `Enable-PSRemoting -Force` is run on them, and their firewall must allow TCP 5985 from the Courier server. Nothing
+was sent to that computer. Use the deploy script on it instead, or fix WinRM and choose **Deploy selected** again.
 
 ### A computer is listed but "No Courier module"
 
-Enable Courier on it: **Endpoints -> Courier module -> Enable on selected**. The computer collects the module at its next
+Enable Courier on it: **Agent Settings -> Courier module -> Enable on selected**. The computer collects the module at its next
 check-in, about a minute later. The card says **Waiting for the computer to collect it** until then, and **Refused by the
 computer** or **Failed** with the reason if it did not take. If the card says there is no package on the server, reinstall
 Courier or tell us.
@@ -108,7 +114,7 @@ every group lookup). Check the account can sign in to the domain from the server
 
 ### Collect logs for support
 
-An administrator can open **Settings -> Logs**. It shows the latest lines of Courier's log, with credentials, names and
+An administrator can open **General Settings -> Logs**. It shows the latest lines of Courier's log, with credentials, names and
 addresses removed, and **Collect logs for support** downloads a single .zip for a support request: the version, the
 environment, your settings with secrets masked, counts of what the database holds and recent log lines. It is built on the
 server and saved to the computer you are using; nothing is sent anywhere automatically. The removal of sensitive details is

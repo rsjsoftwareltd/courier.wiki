@@ -18,10 +18,10 @@ Courier will not let you remove, disable or demote the last administrator, so th
 
 ## Managing accounts
 
-**Settings -> Users** lets an administrator add accounts, change a role, **Reset password**, **Disable** or **Remove** an account.
+**General Settings -> Users** lets an administrator add accounts, change a role, **Reset password**, **Disable** or **Remove** an account.
 A password reset, a disable or a removal signs that person out everywhere at once.
 
-Everyone can change their own password under **Settings -> Users** (the **Change your password** form at the foot of the page);
+Everyone can change their own password under **General Settings -> Users** (the **Change your password** form at the foot of the page);
 it asks for the current one first and keeps only the session in use. Passwords are at least ten characters.
 
 ## Signing in and out
@@ -33,6 +33,6 @@ out ends the session at once.
 
 Signing in to Courier with an Active Directory account, two-factor sign-in, and sign-in shared across RSJ products are not built.
 From another computer, open `https://<server name or address>:8445` and sign in as usual; five wrong passwords lock that computer out
-of signing in for a minute. Administrators can limit the console to certain addresses under **Settings -> Access**.
+of signing in for a minute. Administrators can limit the console to certain addresses under **General Settings -> Access**.
 
 If every administrator is lost, [Backup and Restore](Backup-and-Restore) has the recovery command.

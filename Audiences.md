@@ -14,7 +14,7 @@ A notice goes to whoever is using that computer, so a Computers notice is the ri
 and the wrong one for something meant for a single person.
 
 A computer that is off or offline collects the notice when it comes back, as long as that is before the notice closes. A
-computer that has not got the Courier module cannot show it; the preview warns you and links to **Endpoints**, where you can
+computer that has not got the Courier module cannot show it; the preview warns you and links to **Agent Settings**, where you can
 enable it.
 
 ## People
@@ -42,7 +42,7 @@ for now.
 
 ### Setting it up
 
-Under **Settings -> Directory**, enter:
+Under **Message Settings -> Directory**, enter:
 
 - **Account (DOMAIN\username)** -- use a dedicated account that can only read the directory (an ordinary domain user is
   enough). Courier reads group membership only and never changes anything in the directory.
@@ -80,6 +80,6 @@ for a fresh preview.
 ### What is not built
 
 Sending to a group of computers taken from Active Directory (an administrator can save a list of enrolled computers as an audience under
-**Settings -> Audiences**), people from another domain (they are refused, not
+**Message Settings -> Audiences**), people from another domain (they are refused, not
 guessed), members of a group only through their primary group (for example Domain Users), and signing in to Courier with an
 Active Directory account.

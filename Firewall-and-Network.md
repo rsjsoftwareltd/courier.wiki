@@ -14,7 +14,7 @@ Nothing needs to be reachable from the internet.
 - **People -> the console.** Use the console from any computer on your network: open `https://<server name or address>:8445`
   and sign in. It is the same port the agents use, so the same firewall rule covers it. The first administrator account can only
   be created on the server itself (**Courier -> Open Console** in the Start menu there). To limit the console to certain
-  computers, list their addresses under **Settings -> Access**; the RSJ Agents are not affected by that list. Do not make the
+  computers, list their addresses under **General Settings -> Access**; the RSJ Agents are not affected by that list. Do not make the
   console reachable from the internet.
 - **The Courier server -> your Active Directory**, only if you set up a directory account for group audiences (see
   [Audiences](Audiences)). It connects to the domain controller you name, or finds one, and only reads.

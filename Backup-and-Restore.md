@@ -12,7 +12,7 @@ Courier also backs its database up for itself every night, and can make a passwo
 - **`certs`** -- the certificate Courier made for HTTPS, and its key.
 - **`branding`** -- your school's logo, if you added one.
 - **`backups`** -- the nightly database backups (below).
-- **`logs`** -- the service's log. Useful when asking for help (**Settings -> Logs** shows it and can collect a support .zip); not needed to restore.
+- **`logs`** -- the service's log. Useful when asking for help (**General Settings -> Logs** shows it and can collect a support .zip); not needed to restore.
 - **`updates`** -- an installer downloaded by Update now, kept only until it is used.
 
 Some things in the database are encrypted for this server's Windows identity: the connection secret, the Active Directory
@@ -21,7 +21,7 @@ account's password and the update token. Only the service on the same Windows in
 ## Courier backs the database up for itself
 
 Every night at 02:30, Courier takes a copy of the database, checks that the copy is readable before keeping it, and keeps the
-newest seven. **Settings -> Backup -> Database backup** shows where they go and what is there, with a **Back up now** button if you
+newest seven. **General Settings -> Backup -> Database backup** shows where they go and what is there, with a **Back up now** button if you
 would rather not wait for tonight, and a box to choose another folder.
 
 By default the backups are in `Data\backups`, on the same drive as the database, so they do not survive that drive failing. Type a
@@ -31,7 +31,7 @@ able to read that folder. The page says so when the folder is on the same drive 
 
 ## Restoring from a nightly backup
 
-1. Open **Settings -> Backup**, find the backup in the list and press **Restore...**.
+1. Open **General Settings -> Backup**, find the backup in the list and press **Restore...**.
 2. Read what will be lost: everything recorded after that backup was taken. Type `RESTORE` and press **Prepare restore**. Nothing
    changes yet; Courier has checked the backup and set a copy beside the live database.
 3. Restart the **Courier** service in Services (or restart the server), within 60 minutes. Courier does not restart itself. The
@@ -48,7 +48,7 @@ as well.
 
 ## The settings backup file
 
-**Settings -> Backup -> Backup and restore** (press **Download backup**) makes a file, protected by a password you choose (at least 10 characters; Courier
+**General Settings -> Backup -> Backup and restore** (press **Download backup**) makes a file, protected by a password you choose (at least 10 characters; Courier
 cannot recover it), that holds this server's accounts, audiences, templates, school name and settings, the connection secret, the
 update token, the directory account and the server's certificate. Keep the file and the password somewhere other than the server.
 It does not hold the message history; the nightly database backup does. The logo is not in it: upload it again.

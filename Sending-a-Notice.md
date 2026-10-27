@@ -9,8 +9,8 @@ necessarily *read*.
 ## Who can send
 
 **Administrators** can send to any computers or people. **Senders** can send only to the audiences an administrator gives them (under
-**Settings -> Audiences**), and see only their own history. A notice that reaches more than 25 computers or 50 people needs the sender
-to type the number to confirm; an administrator can change those numbers, and can switch on a daily limit, under **Settings ->
+**Message Settings -> Audiences**), and see only their own history. A notice that reaches more than 25 computers or 50 people needs the sender
+to type the number to confirm; an administrator can change those numbers, and can switch on a daily limit, under **Message Settings ->
 Sending**.
 
 ## The New notice form
@@ -38,7 +38,7 @@ The preview dialog shows:
 - **Closes:** the exact local time it will close, kept current while the preview is open. Anyone who has not acknowledged it by
   then will not see it again.
 - **Warnings.** A computer without the Courier module cannot show the notice until you enable Courier on it (a link opens
-  Endpoints). A computer that is offline collects the notice when it comes back, as long as that is before the notice closes.
+  Agent Settings). A computer that is offline collects the notice when it comes back, as long as that is before the notice closes.
   A person no computer has reported signed in yet gets the notice when an enrolled computer reports them, as long as that is
   before it closes.
 
@@ -84,9 +84,13 @@ default, and deleted once a day after that -- see Settings below.
 
 ## Settings an administrator can use
 
-- **Users** -- add accounts, change roles, reset passwords, disable or remove accounts.
-- **Directory** -- the read-only Active Directory account and the OU limit ([Audiences](Audiences)).
-- **Retention** -- how long History is kept. It is counted from when each notice closed, and is separate from a notice's
+Under **Configuration** in the left-hand menu are three pages, each with its own tabs: **Message Settings** (Audiences, Sending,
+Templates, Retention, Directory), **Agent Settings** (see below) and **General Settings** (Users, Access, Updates, Backup, Logs,
+School, Appearance, Activity, About). An address you bookmarked for a tab, such as `#directory`, still opens that tab.
+
+- **Users** (General Settings) -- add accounts, change roles, reset passwords, disable or remove accounts.
+- **Directory** (Message Settings) -- the read-only Active Directory account and the OU limit ([Audiences](Audiences)).
+- **Retention** (Message Settings) -- how long History is kept. It is counted from when each notice closed, and is separate from a notice's
   expiry. Shortening the period deletes the older notices straight away.
 - **Templates** -- wording you reuse: a name that only you see, a title, a message and an optional default expiry. Anyone who
   can send can start from one; nothing is ever sent without a preview.
@@ -102,5 +106,17 @@ default, and deleted once a day after that -- see Settings below.
 
 **Endpoints** is for administrators. It lists the computers that have checked in -- who is signed in, whether they have the
 Courier module, when they were last seen, online or offline -- with **Send a notice** beside each. **Reset machine key** gives a
-computer a new key at its next check-in, for a computer that has been rebuilt. The **Connection secret** card shows, hides and
-rotates the secret your computers present; rotating it means every computer using the old one must be enrolled again.
+computer a new key at its next check-in, for a computer that has been rebuilt.
+
+## Agent Settings
+
+**Agent Settings** is for administrators and is where the RSJ Agent gets onto your computers. **Deploy** has the
+**Connection secret** (shows, hides and rotates the secret your computers present; rotating it means every computer using the
+old one must be enrolled again), **Deploy the RSJ Agent** (the script) and **Find computers in Active Directory**, whose **Run AD
+discovery** button searches the directory with the read-only account saved under **Message Settings -> Directory** (only your
+school's OUs if you limited Courier to them there; computers that have not signed in for 30 days are left out). **Devices** lists
+what it found that has no RSJ Agent yet: **Unregistered**, **Unreachable** (a push could not reach it, with the reason) and
+**Excluded** (left out on purpose; **Restore** puts it back). Tick computers and choose **Deploy selected** to push the RSJ Agent
+to them over WinRM with a Windows administrator account typed for that one deployment, which Courier never saves or logs. WinRM is
+off by default on Windows 10 and 11 clients, so for those use the script. **Courier module** switches Courier on, or off, for the
+enrolled computers.

@@ -64,14 +64,14 @@ That is for recovery only, and it refuses to replace an account that exists.
 
 ## Step 4 -- Put the RSJ Agent on a computer
 
-1. In the console, open **Endpoints** and find **Deploy the RSJ Agent**. Enter the server's name as your computers reach it and
+1. In the console, open **Agent Settings** (under Configuration, on the **Deploy** tab) and find **Deploy the RSJ Agent**. Enter the server's name as your computers reach it and
    choose **Download deploy script**. The script contains your server's connection secret: keep it private and delete it when you
    are done.
 2. Copy it to the computer and run it from an elevated Windows PowerShell window:
    `powershell.exe -ExecutionPolicy Bypass -File .\Deploy-RSJAgent-Courier.ps1`. It downloads the RSJ Agent from your Courier
    server, checks it is exactly the build the server holds, installs it and enrols it. If a newer RSJ Agent is already there, it
    is kept and only enrolled. Run again on a computer already enrolled with this server, it installs nothing; it only starts the RSJ Agent's service if that had stopped.
-3. For many computers, add the same script as a Group Policy computer startup script (the Endpoints page shows the steps), or run
+3. For many computers, add the same script as a Group Policy computer startup script (the Deploy tab shows the steps), or run
    it with your deployment tool.
 
 Already have the RSJ Agent from Groundskeeper or Caretaker? `Enrol-Courier.ps1` (in the Courier program folder) adds Courier to it
@@ -81,10 +81,10 @@ The computer appears on the **Endpoints** page shortly afterwards, under **Compu
 
 ## Step 5 -- Enable Courier on it
 
-A computer shows notices only once it has the Courier module. On **Endpoints**, in the **Courier module** card, tick the
+A computer shows notices only once it has the Courier module. On **Agent Settings**, on the **Courier module** tab, tick the
 computer and choose **Enable on selected** (or **Enable on all enrolled computers**). The computer collects the module at its
 next check-in -- about a minute -- installs it, and the card then shows **Installed**. The agent's other modules are not
-touched. **Remove Courier** on the same card takes the module off a computer again.
+touched. **Remove Courier** on the same tab takes the module off a computer again.
 
 ## Step 6 -- Send a first notice
 
@@ -102,7 +102,7 @@ people.
 
 ## Accounts
 
-Under **Settings -> Users**, administrators add accounts. There are two roles. An **administrator** can send notices, sees
+Under **General Settings -> Users**, administrators add accounts. There are two roles. An **administrator** can send notices, sees
 everyone's history, and manages users, templates, the school name and logo, retention and the directory. A **sender** sees their own history
 only, and can send only to the audiences an administrator gives them. Courier will not let you remove the last administrator.
 

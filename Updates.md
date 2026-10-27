@@ -12,7 +12,7 @@ the program files and starts it again. Your data folder is not touched. Take a c
 
 ## The Updates tab
 
-**Settings -> Updates** is for administrators. It shows the version installed and lets you:
+**General Settings -> Updates** is for administrators. It shows the version installed and lets you:
 
 - **Check for updates** -- look for a newer published version and show its release notes.
 - **Verify & prepare installer** and **Download verified installer** -- download the installer, check it against the checksum
@@ -27,7 +27,7 @@ release, and will not install an older version than the one running.
 
 ## Update channel
 
-**Settings -> Updates -> Update channel** chooses where the check looks:
+**General Settings -> Updates -> Update channel** chooses where the check looks:
 
 - **Stable** -- public releases. It becomes the default when the first public release is out.
 - **Beta (default for now)** -- try new features before the public release. Beta builds are tested by RSJ Software but may still have rough edges.
