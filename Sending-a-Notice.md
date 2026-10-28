@@ -26,7 +26,9 @@ Sending**.
 
 The form keeps what you have written if you go to another page and back. **Start from a template** (when your administrator
 has made some) fills in the title, message and expiry; you can change anything before you preview, and it asks before replacing
-text you have already written.
+text you have already written. A template with **blanks** shows a short form instead (a date, a room, a choice from a
+list...): fill it in and the notice is written for you, shown under the form as "This is what people will see". **Edit the
+words by hand** (it asks first) turns it into an ordinary notice. Who receives it is still chosen below, as always.
 
 ## The preview
 
@@ -93,7 +95,9 @@ School, Appearance, Activity, About). An address you bookmarked for a tab, such 
 - **Retention** (Message Settings) -- how long History is kept. It is counted from when each notice closed, and is separate from a notice's
   expiry. Shortening the period deletes the older notices straight away.
 - **Templates** -- wording you reuse: a name that only you see, a title, a message and an optional default expiry. Anyone who
-  can send can start from one; nothing is ever sent without a preview.
+  can send can start from one; nothing is ever sent without a preview. Add up to 10 **blanks** (short text, longer text, date,
+  time or a choice from a list) and write {Label} in the title or message where each goes; the Insert buttons do it for you. A
+  blank that is not required drops its whole line when left empty. A template does not choose who receives the notice.
 - **School** -- your school's name and a PNG or JPEG logo, shown in the console's top bar and in the preview. The console
   tells you the size limits when you choose a file.
 - **Logs** -- the latest lines of Courier's log, and **Collect logs for support**, which downloads a diagnostics .zip (see
