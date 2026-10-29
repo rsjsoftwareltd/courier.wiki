@@ -17,7 +17,7 @@ Sending**.
 
 1. **Send to.** Choose **Computers** (tick the computers, with a filter box, **Select all** and **Clear**) or **People** (type
    usernames, and optionally Active Directory groups). [Audiences](Audiences) covers both.
-2. **Title and message.** Plain text. The form shows how much of the message you have used. Take care over anything you
+2. **Title and message.** The toolbar above the message adds bold, lists, a heading or a highlighted line, and you can choose the text size and font ([Formatting a notice](Formatting-a-Notice)). The form shows how much of the message you have used. Take care over anything you
    would not want a whole room to read: a notice on a screen can be seen by whoever is using that computer.
 3. **Expires after.** 15 minutes, 1 hour (the default), 4 hours, **End of today**, 1 day, or **Custom** minutes. The form
    tells you the longest allowed. A length counts from the moment you send; **End of today** is a fixed moment, worked out
@@ -34,8 +34,7 @@ words by hand** (it asks first) turns it into an ordinary notice. Who receives i
 
 The preview dialog shows:
 
-- **The notice** as the computer will show it. If your school has a name or logo set, it shows above the notice here; it is
-  *not* shown in the notice window on the computers yet, and the preview says so.
+- **The notice** as the computer will show it, with your school's name and logo above it if they are set (**General Settings -> School**).
 - **Goes to:** who it reaches in words -- the computers by name, or the people and how many computers each is signed in on.
 - **Closes:** the exact local time it will close, kept current while the preview is open. Anyone who has not acknowledged it by
   then will not see it again.

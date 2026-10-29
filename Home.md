@@ -14,11 +14,18 @@ not, and Courier makes no promise about emergency delivery -- please read those 
 - [Getting Started](Getting-Started) -- install Courier, enrol your first computer and send a first notice
 - [Sending a notice](Sending-a-Notice) -- the New notice form, the preview, expiry, results, history and templates
 - [Audiences](Audiences) -- sending to computers or to people, and Active Directory groups
+- [Active Directory groups](Active-Directory-groups) -- finding, counting and addressing groups, and what is not built
+- [Formatting a notice](Formatting-a-Notice) -- bold, lists, a highlighted line, text size and font
+- [Priority notices and All clear](Priority-Notices) -- urgent notices, the red band, sound, Cancel and All clear
+- [Templates](Templates) -- wording you reuse, with blanks for a date, a room or a choice
+- [Sender limits](Sender-limits) -- school-wide and per-sender limits
+- [Agent Settings](Agent-Settings) -- deploying the RSJ Agent, the device lists and the Courier module
 - [Accounts and Sign-in](Accounts-and-Sign-in) -- administrators and senders, passwords, and what happens when one is lost
 - [Firewall and Network](Firewall-and-Network) -- the one port Courier uses, what talks to what, and the certificate
 - [Backup and Restore](Backup-and-Restore) -- what to copy, and how to put it back
 - [Updates](Updates) -- moving to a newer version, and the Updates tab
 - [Troubleshooting](Troubleshooting) -- common problems and what to check
+- [Support bundle](Support-bundle) -- the diagnostics .zip for a support request, and what is in it
 - [Releases](https://github.com/rsjsoftwareltd/courier/releases) -- download the latest version
 - [Discussions](https://github.com/orgs/rsjsoftwareltd/discussions/categories/courier) -- questions and ideas, in RSJ Software's shared space; report problems as [Issues](https://github.com/rsjsoftwareltd/courier/issues)
 
