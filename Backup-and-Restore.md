@@ -16,7 +16,7 @@ Courier also backs its database up for itself every night, and can make a passwo
 - **`updates`** -- an installer downloaded by Update now, kept only until it is used.
 
 Some things in the database are encrypted for this server's Windows identity: the connection secret, the Active Directory
-account's password and the update token. Only the service on the same Windows installation can read them.
+account's password, the update token and each account's two-factor secret. Only the service on the same Windows installation can read them.
 
 ## Courier backs the database up for itself
 
@@ -43,14 +43,14 @@ mistaken restore can be undone by hand: stop the service, put that file back as 
 `courier.db-shm`, start the service. **Cancel the restore** on the same page throws a prepared restore away.
 
 If the backup came from another server, the secrets in it (the connection secret, the update token, the directory account's
-password) cannot be opened by this one. The page says which; enter them again, or restore a settings backup file (next section)
+password, the two-factor secrets) cannot be opened by this one. The page says which; enter them again, or restore a settings backup file (next section)
 as well.
 
 ## The settings backup file
 
 **General Settings -> Backup -> Backup and restore** (press **Download backup**) makes a file, protected by a password you choose (at least 10 characters; Courier
 cannot recover it), that holds this server's accounts, audiences, templates, school name and settings, the connection secret, the
-update token, the directory account and the server's certificate. Keep the file and the password somewhere other than the server.
+update token, the directory account, the server's certificate and each account's two-factor sign-in (so restoring it does not turn anyone's off). Keep the file and the password somewhere other than the server.
 It does not hold the message history; the nightly database backup does. The logo is not in it: upload it again.
 
 To use it, choose the file on the same page, type its password and press **Restore**. The accounts, audiences, templates and

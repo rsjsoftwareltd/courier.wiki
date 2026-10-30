@@ -24,6 +24,19 @@ A password reset, a disable or a removal signs that person out everywhere at onc
 Everyone can change their own password under **General Settings -> Users** (the **Change your password** form at the foot of the page);
 it asks for the current one first and keeps only the session in use. Passwords are at least ten characters.
 
+## Two-factor sign-in
+
+Two-factor sign-in is optional, account by account. Under **General Settings -> Users** each person has a **Two-factor sign-in** card.
+Press **Set up two-factor sign-in**, scan the code with an authenticator app on your phone (Microsoft Authenticator, Google Authenticator,
+Authy and others) or type the secret into it by hand, then enter the 6-digit code the app shows. Courier then shows eight recovery codes,
+once: keep them somewhere safe. Any one signs you in if you lose your phone, and each works only once.
+
+After that, signing in asks for the password and then for a code from the app (or a recovery code). A code works once. Wrong codes count
+toward the same one-minute wait as wrong passwords. To turn it off you need your password and a current code (or a recovery code).
+
+An administrator can see who has two-factor on in the Users table, and can press **Reset two-factor** for an account whose phone is lost; that
+person then signs in with their password alone until they set it up again.
+
 ## Signing in and out
 
 A sign-in lasts up to eight hours. After repeated wrong passwords, Courier asks you to wait a minute before trying again. Signing
@@ -31,7 +44,7 @@ out ends the session at once.
 
 ## Not here yet
 
-Signing in to Courier with an Active Directory account, two-factor sign-in, and sign-in shared across RSJ products are not built.
+Signing in to Courier with an Active Directory account and sign-in shared across RSJ products are not built.
 From another computer, open `https://<server name or address>:8445` and sign in as usual; five wrong passwords lock that computer out
 of signing in for a minute. Administrators can limit the console to certain addresses under **General Settings -> Access**.
 
