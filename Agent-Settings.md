@@ -1,7 +1,7 @@
 # Agent Settings
 
 **Agent Settings**, under **Configuration** in the left-hand menu, is for administrators. It is where the RSJ Agent gets onto your
-computers and where Courier is switched on for them. It has three tabs: **Deploy**, **Devices** and **Courier module**. One RSJ Agent
+computers, and Courier goes onto them with it. It has two tabs: **Deploy** and **Devices**. One RSJ Agent
 serves Courier and the RSJ products beside it, so a computer that already runs Groundskeeper or Caretaker already has it.
 
 ## Deploy
@@ -17,19 +17,19 @@ serves Courier and the RSJ products beside it, so a computer that already runs G
 
 ## Devices
 
-The **Registered** list is the computers that have the RSJ Agent and have checked in: who is signed in, whether Courier is installed,
-when each was last seen and whether it is online. **Send a notice** sits beside each, and **Reset machine key** gives a rebuilt computer
-a new key at its next check-in. A search box, a page size and **Refresh** help with a long list.
+The **Registered** list is the computers that have the RSJ Agent and have checked in: who is signed in, the version of the RSJ Agent
+and of the Courier module on each, when each was last seen and whether it is online. **Send a notice** sits beside each, and **Reset
+machine key** gives a rebuilt computer a new key at its next check-in. A search box, a page size and **Refresh** help with a long list.
+
+You do not switch Courier on. A computer with the RSJ Agent collects the Courier module by itself at its next check-in, about a minute
+later, and the list shows **Installed**; a computer that runs another RSJ product's agent gets it the same way. If an install failed or
+was refused, the list says why. **Remove Courier** takes the module off one computer (it asks first; the agent and the other products'
+modules stay), and Courier does not put it back by itself: **Put Courier back** does, or **Install Courier** to try again after a
+failure.
 
 The other lists are what discovery found that has no RSJ Agent yet: **Unregistered**, **Unreachable** (a push could not reach it, with the
 reason) and **Excluded** (left out on purpose; **Restore** puts it back). Tick computers and choose **Deploy selected** to **push** the RSJ
 Agent over WinRM, with a Windows administrator account and password typed for that one push, which Courier never saves or logs. WinRM is
 off by default on Windows 10 and 11, so for those use the script.
-
-## Courier module
-
-A computer shows notices only once it has the Courier module. Tick computers and choose **Enable on selected** (or **Enable on all enrolled
-computers**). The computer collects the module at its next check-in, about a minute later, and shows **Installed**. The agent's other
-modules are not touched. **Remove Courier** takes it off again.
 
 See [Getting Started](Getting-Started), [Firewall and Network](Firewall-and-Network) and [Troubleshooting](Troubleshooting).

@@ -14,8 +14,8 @@ A notice goes to whoever is using that computer, so a Computers notice is the ri
 and the wrong one for something meant for a single person.
 
 A computer that is off or offline collects the notice when it comes back, as long as that is before the notice closes. A
-computer that has not got the Courier module cannot show it; the preview warns you and links to **Agent Settings**, where you can
-enable it.
+computer that has not got the Courier module cannot show it; the preview warns you and links to **Agent Settings**, where each
+computer says whether it has the module and, if Courier was removed from it, lets you put it back.
 
 ## People
 
