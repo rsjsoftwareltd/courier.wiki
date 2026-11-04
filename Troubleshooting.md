@@ -62,10 +62,10 @@ was sent to that computer. Use the deploy script on it instead, or fix WinRM and
 
 ### A computer is listed but "No Courier module"
 
-The computer collects the module by itself at its next check-in, about a minute later. Under **Agent Settings -> Devices ->
-Registered** it says **Waiting for the computer to collect it** until then, and **Refused by the computer** or **Failed** with the
-reason if it did not take; **Install Courier** on that row tries again. If Courier was removed from the computer on purpose it stays
-off until you choose **Put Courier back**. If the list says there is no package on the server, reinstall Courier or tell us.
+Enable Courier on it: **Agent Settings -> Courier module -> Enable on selected**. The computer collects the module at its next
+check-in, about a minute later. The card says **Waiting for the computer to collect it** until then, and **Refused by the
+computer** or **Failed** with the reason if it did not take. If the card says there is no package on the server, reinstall
+Courier or tell us.
 
 ### A notice stays on Waiting
 

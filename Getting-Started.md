@@ -79,12 +79,12 @@ without reinstalling, as before.
 
 The computer appears under **Agent Settings**, **Devices**, **Registered** shortly afterwards. Do this on one computer first.
 
-## Step 5 -- Check that Courier is on it
+## Step 5 -- Enable Courier on it
 
-A computer shows notices only once it has the Courier module, and you do not need to switch it on: the computer collects the module
-by itself at its next check-in -- about a minute -- installs it, and **Devices**, **Registered** then shows **Installed**. The agent's
-other modules are not touched. **Remove Courier** on the same list takes the module off a computer again, and **Put Courier back**
-undoes that.
+A computer shows notices only once it has the Courier module. On **Agent Settings**, on the **Courier module** tab, tick the
+computer and choose **Enable on selected** (or **Enable on all enrolled computers**). The computer collects the module at its
+next check-in -- about a minute -- installs it, and the card then shows **Installed**. The agent's other modules are not
+touched. **Remove Courier** on the same tab takes the module off a computer again.
 
 ## Step 6 -- Send a first notice
 

@@ -38,8 +38,8 @@ The preview dialog shows:
 - **Goes to:** who it reaches in words -- the computers by name, or the people and how many computers each is signed in on.
 - **Closes:** the exact local time it will close, kept current while the preview is open. Anyone who has not acknowledged it by
   then will not see it again.
-- **Warnings.** A computer without the Courier module cannot show the notice until it has installed it, which it does by itself at
-  its next check-in unless Courier was removed from it (a link opens Agent Settings). A computer that is offline collects the notice when it comes back, as long as that is before the notice closes.
+- **Warnings.** A computer without the Courier module cannot show the notice until you enable Courier on it (a link opens
+  Agent Settings). A computer that is offline collects the notice when it comes back, as long as that is before the notice closes.
   A person no computer has reported signed in yet gets the notice when an enrolled computer reports them, as long as that is
   before it closes.
 
@@ -118,5 +118,5 @@ a new key at its next check-in, for a computer that has been rebuilt. The other 
 yet: **Unregistered**, **Unreachable** (a push could not reach it, with the reason) and
 **Excluded** (left out on purpose; **Restore** puts it back). Tick computers and choose **Deploy selected** to push the RSJ Agent
 to them over WinRM with a Windows administrator account typed for that one deployment, which Courier never saves or logs. WinRM is
-off by default on Windows 10 and 11 clients, so for those use the script. The Courier module goes onto a computer by itself once it
-has the RSJ Agent; the **Registered** list shows it, and has **Remove Courier** and **Put Courier back**.
+off by default on Windows 10 and 11 clients, so for those use the script. **Courier module** switches Courier on, or off, for the
+enrolled computers.

@@ -19,7 +19,7 @@ not, and Courier makes no promise about emergency delivery -- please read those 
 - [Priority notices and All clear](Priority-Notices) -- urgent notices, the red band, sound, Cancel and All clear
 - [Templates](Templates) -- wording you reuse, with blanks for a date, a room or a choice
 - [Sender limits](Sender-limits) -- school-wide and per-sender limits
-- [Agent Settings](Agent-Settings) -- deploying the RSJ Agent, the device lists, and the Courier module on each computer
+- [Agent Settings](Agent-Settings) -- deploying the RSJ Agent, the device lists and the Courier module
 - [Accounts and Sign-in](Accounts-and-Sign-in) -- administrators and senders, passwords, and what happens when one is lost
 - [Firewall and Network](Firewall-and-Network) -- the one port Courier uses, what talks to what, and the certificate
 - [Backup and Restore](Backup-and-Restore) -- what to copy, and how to put it back
