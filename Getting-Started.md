@@ -56,8 +56,9 @@ On the server itself, choose **Courier -> Open Console** from the Start menu. It
 - The page offers **Create admin account**. Enter a username, a display name and a password of at least ten characters, twice.
   This can only be done on the server itself, and only while Courier has no accounts. There is no default password.
 
-You are signed in straight away. **The console opens from the server only**: other computers cannot open it, by design. Only
-the RSJ Agents on your computers talk to Courier over the network.
+You are signed in straight away. **Only this first account has to be made on the server**: after that, staff can open the console
+from other computers on your network (`https://<server name or address>:8445`), always behind its sign-in. The RSJ Agents on your
+computers talk to Courier over the same port.
 
 If every account is ever lost, run `Courier.exe --setup-admin` from an elevated prompt in the program folder on the server.
 That is for recovery only, and it refuses to replace an account that exists.
