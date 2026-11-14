@@ -6,7 +6,7 @@ serves Courier and the RSJ products beside it, so a computer that already runs G
 
 ## Deploy
 
-- **Connection secret.** Every enrolled computer presents this secret, and it belongs to Courier alone. You can show it, hide it and
+- **Connection secret.** Every computer uses this secret to sign in to Courier, and no other product accepts it. You can show it, hide it and
   **rotate** it. Rotating it means every computer enrolled with the old one must be enrolled again.
 - **Deploy the RSJ Agent.** Type the server's name as your computers reach it and choose **Download deploy script**. Run the script from
   an elevated PowerShell on a computer, or add it as a Group Policy computer startup script for many; the page lists the steps. It
