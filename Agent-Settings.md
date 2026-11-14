@@ -18,7 +18,7 @@ serves Courier and the RSJ products beside it, so a computer that already runs G
 ## Devices
 
 The **Registered** list is the computers that have the RSJ Agent and have checked in: who is signed in, whether Courier is installed,
-when each was last seen and whether it is online. **Send a notice** sits beside each, and **Reset machine key** gives a rebuilt computer
+when each was last seen and whether it is online. **Send a notice** sits beside each, and **Reset computer key** gives a rebuilt computer
 a new key at its next check-in. A search box, a page size and **Refresh** help with a long list.
 
 The other lists are what discovery found that has no RSJ Agent yet: **Unregistered**, **Unreachable** (a push could not reach it, with the

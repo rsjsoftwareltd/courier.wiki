@@ -52,7 +52,7 @@ administrator can reset it under **General Settings -> Users**; the person is si
 - **Can the computer reach the server on TCP port 8445?** If you unticked the firewall option at install, add an inbound rule
   for TCP 8445 yourself. Check the server's name resolves from the computer.
 - **Did you use the current connection secret?** Rotating the secret on Agent Settings (Deploy) means every computer enrolled with the old
-  one must be enrolled again. A computer that was rebuilt can be given a new key with **Reset machine key**.
+  one must be enrolled again. A computer that was rebuilt can be given a new key with **Reset computer key**.
 
 ### Deploy selected says it could not reach a computer
 

@@ -113,7 +113,7 @@ old one must be enrolled again), **Deploy the RSJ Agent** (the script) and **Fin
 discovery** button searches the directory with the read-only account saved under **Message Settings -> Directory** (only your
 school's OUs if you limited Courier to them there; computers that have not signed in for 30 days are left out). **Devices** starts with
 **Registered**: the computers that have the RSJ Agent and have checked in -- who is signed in, whether they have the Courier
-module, when they were last seen, online or offline -- with **Send a notice** beside each. **Reset machine key** gives a computer
+module, when they were last seen, online or offline -- with **Send a notice** beside each. **Reset computer key** gives a computer
 a new key at its next check-in, for a computer that has been rebuilt. The other lists are what it found that has no RSJ Agent
 yet: **Unregistered**, **Unreachable** (a push could not reach it, with the reason) and
 **Excluded** (left out on purpose; **Restore** puts it back). Tick computers and choose **Deploy selected** to push the RSJ Agent
