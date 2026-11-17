@@ -35,8 +35,7 @@ Use one of your recovery codes to sign in, then turn two-factor off and set it u
 no recovery codes left, another administrator can press **Reset two-factor** beside your name in the Users table; you
 then sign in with your password alone and set it up again.
 
-Keep a second administrator account, or keep your recovery codes somewhere safe: if you are the only administrator
-and have lost both your phone and your recovery codes, write to support@rsjsoftware.com.
+If no administrator can sign in, run `Courier.exe --setup-admin` from an elevated prompt in the program folder on the server. After you type YES it makes another administrator without changing any existing account; sign in with it and reset the locked-out account from General Settings -> Users.
 
 ## Notes
 

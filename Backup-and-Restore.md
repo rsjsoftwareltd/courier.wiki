@@ -73,7 +73,6 @@ To restore a copy: stop the service, put the copied `Data` folder back in place 
 
 It brings back the history as it was at the time of the backup. A notice sent after that is not in it.
 
-## If every administrator account is lost
+## If no administrator can sign in
 
-Run `Courier.exe --setup-admin` from an elevated prompt in the program folder. It is for recovery only, and refuses to replace an
-account that exists. See [Getting Started](Getting-Started).
+If no administrator can sign in, run `Courier.exe --setup-admin` from an elevated prompt in the program folder on the server. After you type YES it makes another administrator without changing any existing account; sign in with it and reset the locked-out account from General Settings -> Users. If every account has been lost, the same command makes the first administrator again. See [Getting Started](Getting-Started).

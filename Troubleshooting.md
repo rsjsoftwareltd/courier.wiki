@@ -34,12 +34,13 @@ continue.
 
 It appears only on the server itself and only while Courier has no accounts. If someone has already created one, you see the
 ordinary sign-in. If every account has been lost, run `Courier.exe --setup-admin` from an elevated prompt in the program folder
-(`C:\Program Files\RSJ Software\Courier`); it refuses to replace an account that exists.
+(`C:\Program Files\RSJ Software\Courier`); it never changes an account that exists.
 
 ### I am locked out, or forgot my password
 
 After several wrong passwords from one address Courier asks you to try again in a minute. If you have forgotten the password, an
 administrator can reset it under **General Settings -> Users**; the person is signed out everywhere and signs in with the new one.
+If no administrator can sign in, run `Courier.exe --setup-admin` from an elevated prompt in the program folder on the server. After you type YES it makes another administrator without changing any existing account; sign in with it and reset the locked-out account from General Settings -> Users.
 
 ## Computers
 
