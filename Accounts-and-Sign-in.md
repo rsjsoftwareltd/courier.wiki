@@ -26,7 +26,7 @@ it asks for the current one first and keeps only the session in use. Passwords a
 
 ## Two-factor sign-in
 
-Two-factor sign-in is optional, account by account. Under **General Settings -> Users** each person has a **Two-factor sign-in** card.
+Two-factor sign-in is per account, and optional unless an administrator requires it for everyone ([Two-factor sign-in](Two-Factor-Sign-in) has the detail). Under **General Settings -> Users** each person has a **Two-factor sign-in** card.
 Press **Set up two-factor sign-in**, scan the code with an authenticator app on your phone (Microsoft Authenticator, Google Authenticator,
 Authy and others) or type the secret into it by hand, then enter the 6-digit code the app shows. Courier then shows eight recovery codes,
 once: keep them somewhere safe. Any one signs you in if you lose your phone, and each works only once.

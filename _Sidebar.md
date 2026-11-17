@@ -15,6 +15,7 @@
 - [Sender limits](Sender-limits)
 - [Agent Settings](Agent-Settings)
 - [Accounts and Sign-in](Accounts-and-Sign-in)
+- [Two-factor sign-in](Two-Factor-Sign-in)
 - [Firewall and Network](Firewall-and-Network)
 - [Backup and Restore](Backup-and-Restore)
 - [Updates](Updates)
