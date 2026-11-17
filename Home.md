@@ -21,6 +21,7 @@ not, and Courier makes no promise about emergency delivery -- please read those 
 - [Sender limits](Sender-limits) -- school-wide and per-sender limits
 - [Agent Settings](Agent-Settings) -- deploying the RSJ Agent, the device lists and the Courier module
 - [Accounts and Sign-in](Accounts-and-Sign-in) -- administrators and senders, passwords, and what happens when one is lost
+- [Two-factor sign-in](Two-Factor-Sign-in) -- a code from a phone app at sign-in, requiring it for everyone, and a lost phone
 - [Firewall and Network](Firewall-and-Network) -- the one port Courier uses, what talks to what, and the certificate
 - [Backup and Restore](Backup-and-Restore) -- what to copy, and how to put it back
 - [Updates](Updates) -- moving to a newer version, and the Updates tab
