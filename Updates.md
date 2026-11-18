@@ -21,6 +21,9 @@ the program files and starts it again. Your data folder is not touched. Take a c
   reconnects by itself. **Recent updates** lists every result, including a failed one and why.
 - **Allow automatic updates** -- off unless you turn it on. Once a night, at 03:00, Courier looks for a newer version and installs
   it by itself, once per version.
+- **Install updates automatically only between** -- two times on the server's clock, for example 18:00 and 07:00 (the window may
+  cross midnight). An update found outside the window waits and installs at the first check inside it; with a window set, Courier
+  checks every 15 minutes. Leave both blank to install as soon as an update is found. **Update now** ignores the window.
 
 Whichever way it happens, Courier will not install an installer whose checksum does not match the one published with the
 release, and will not install an older version than the one running.
