@@ -22,7 +22,7 @@ Sending**.
 3. **Expires after.** 15 minutes, 1 hour (the default), 4 hours, **End of today**, 1 day, or **Custom** minutes. The form
    tells you the longest allowed. A length counts from the moment you send; **End of today** is a fixed moment, worked out
    when you open the preview.
-4. **Preview...** Nothing is sent from this form. The preview does the sending.
+4. **Preview and send.** Nothing is sent from this form. The preview does the sending.
 
 The form keeps what you have written if you go to another page and back. **Start from a template** (when your administrator
 has made some) fills in the title, message and expiry; you can change anything before you preview, and it asks before replacing

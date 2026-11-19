@@ -93,7 +93,7 @@ touched. **Remove Courier** on the same tab takes the module off a computer agai
 2. Under **Send to**, leave **Computers** selected and tick your computer. (Or choose **Send a notice** beside it on
    **Agent Settings**, **Devices**, **Registered**, which ticks it for you.)
 3. Give the notice a title and a message, and leave **Expires after** at one hour.
-4. Choose **Preview...**. Check how the notice will look, who it reaches and when it closes, then choose the Send button at
+4. Choose **Preview and send**. Check how the notice will look, who it reaches and when it closes, then choose the Send button at
    the bottom of the preview (its label says how many computers it goes to).
 5. You land on the notice's **Results** page. On the computer, the notice appears in its own window; the person acknowledges it
    to close it. Results shows each step as it happens.

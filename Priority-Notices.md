@@ -17,7 +17,7 @@ Sending -> Priority notices**, whatever a sender chooses.
 1. On **New notice**, write the notice as usual and tick **Send as a Priority notice**. The expiry starts at 15 minutes; choose a
    longer one only on purpose.
 2. Tick **Play a short sound on the computer** if you want one.
-3. **Preview...** shows a warning box. Read it and tick **I have read this, and I am using Courier as an extra channel only.**
+3. **Preview and send** shows a warning box. Read it and tick **I have read this, and I am using Courier as an extra channel only.**
    before you can send.
 
 ## What the computer does
