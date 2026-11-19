@@ -20,6 +20,8 @@ Sending -> Priority notices**, whatever a sender chooses.
 3. **Preview and send** shows a warning box. Read it and tick **I have read this, and I am using Courier as an extra channel only.**
    before you can send.
 
+<img src="https://courier.rsjsoftware.com/img/docs/priority-notices-preview.webp" alt="The preview of a Priority notice, with its red band, its warning, and the box to tick to confirm Courier is only an extra channel before Send is allowed." width="1168" height="1578" />
+
 ## What the computer does
 
 - The red **PRIORITY NOTICE** band across the top, and the sound if chosen and allowed.

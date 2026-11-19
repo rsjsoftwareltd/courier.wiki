@@ -14,6 +14,8 @@ administrator requires it for everyone.
 4. **Save the eight recovery codes** shown next. They appear once. Any one of them signs you in if you lose your
    phone, and each works only once.
 
+<img src="https://courier.rsjsoftware.com/img/docs/two-factor-sign-in-settings.webp" alt="General Settings, Users: the Two-factor sign-in card, showing Off and the Set up two-factor sign-in button." width="1200" height="164" />
+
 From then on, signing in asks for your password, then for the current code from the app (or one of your recovery
 codes). Wrong codes count toward the same one-minute wait as wrong passwords.
 

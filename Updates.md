@@ -12,6 +12,8 @@ the program files and starts it again. Your data folder is not touched. Take a c
 
 ## The Updates tab
 
+<img src="https://courier.rsjsoftware.com/img/docs/updates-tab.webp" alt="General Settings, Updates: the installed version with Check for updates, the hours updates may install, and the update channel." width="1200" height="802" />
+
 **General Settings -> Updates** is for administrators. It shows the version installed and lets you:
 
 - **Check for updates** -- look for a newer published version and show its release notes.

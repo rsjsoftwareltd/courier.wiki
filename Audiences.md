@@ -22,6 +22,8 @@ enable it.
 You name people instead of machines, and Courier delivers the notice to the sign-ins of those people on the computers that
 report them.
 
+<img src="https://courier.rsjsoftware.com/img/docs/audiences-people.webp" alt="The New notice form with People chosen: a box for usernames, the names of people seen signed in, and a search for Active Directory groups." width="1200" height="917" />
+
 - **Usernames.** One per line or separated by commas, for example `SCHOOL\jsmith` or `jsmith@school.sch.uk`. They are matched
   to the name each computer reports for the person signed in, including the domain; capitals are ignored. The two spellings are
   different names to Courier, so use the form your computers report. The page offers the names it has seen signed in as quick

@@ -24,6 +24,8 @@ Every night at 02:30, Courier takes a copy of the database, checks that the copy
 newest seven. **General Settings -> Backup -> Database backup** shows where they go and what is there, with a **Back up now** button if you
 would rather not wait for tonight, and a box to choose another folder.
 
+<img src="https://courier.rsjsoftware.com/img/docs/backup-and-restore-tab.webp" alt="General Settings, Backup: the nightly database backup status, the backup folder, and the password-protected settings file with its Download and Restore buttons." width="1200" height="763" />
+
 By default the backups are in `Data\backups`, on the same drive as the database, so they do not survive that drive failing. Type a
 folder on another drive or a network share in **Backup folder** (a full path; the Courier service, which runs as Local Service,
 must be allowed to write there). A backup holds everything in the database, so only administrators and the Courier service should be

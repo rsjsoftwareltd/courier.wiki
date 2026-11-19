@@ -8,6 +8,8 @@ choose. The preview shows exactly what the computers will show.
 Above the message box on **New notice** there are six buttons. Each one types a short code into the message; the message stays
 plain text you can read and edit, and the computers show the formatting instead of the code. Hover over a button to see its code.
 
+<img src="https://courier.rsjsoftware.com/img/docs/formatting-a-notice-toolbar.webp" alt="Step 2 of the New notice form, What should it say: a title, then the message box with its toolbar of Bold, Italic, Heading, bullet list, numbered list and Important buttons and the text size choice." width="1200" height="748" />
+
 | Button | What it types | What the computer shows |
 |---|---|---|
 | **B** | `**words**` | **bold** |

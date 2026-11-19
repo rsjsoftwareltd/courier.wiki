@@ -13,6 +13,8 @@ Under **Message Settings -> Directory**, enter a **read-only** account as DOMAIN
 controller. The password is encrypted for the Courier service, is never shown again and is never written to a log. **Test** signs in
 and says in words whether group lookups will work.
 
+<img src="https://courier.rsjsoftware.com/img/docs/active-directory-groups-directory.webp" alt="Message Settings, Directory: the read-only Active Directory account with its Remove, Test and Save buttons, and the box that limits Courier to a school's own OUs." width="1200" height="802" />
+
 If your school **shares a domain with other schools**, also fill in **Limit to these OUs**: one distinguished name per line, for example
 `OU=Example Academy,DC=school,DC=local`. Empty means the whole domain.
 
@@ -21,6 +23,8 @@ If your school **shares a domain with other schools**, also fill in **Limit to t
 On **New notice** (choose **People**) and on **Message Settings -> Audiences** (choose the Active Directory groups kind), **Find a group**
 searches group names as you type and lists what it found, with where each group lives and its description. **Add** puts a group in the
 list.
+
+<img src="https://courier.rsjsoftware.com/img/docs/active-directory-groups-find-a-group.webp" alt="Adding an audience: typing year in Find a group or OU lists the matching Active Directory groups, each with Add and Count computers buttons." width="1200" height="748" />
 
 - A group outside your OUs is labelled **Outside your OUs**, not hidden.
 - If Active Directory cannot be reached, the search is switched off and says so.
@@ -36,6 +40,8 @@ list.
 
 When you save an audience made of groups, Courier **checks that each group exists**. A name it cannot find is refused, with "Did you mean"
 only from the search's own results. If Active Directory cannot be reached, the audience is saved marked **Not checked**.
+
+<img src="https://courier.rsjsoftware.com/img/docs/audiences-list.webp" alt="Message Settings, Audiences: saved audiences, each with who it is for, who it is given to, and Edit and Delete buttons." width="1200" height="442" />
 
 ## When you send
 

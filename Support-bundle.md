@@ -9,6 +9,8 @@ it, and you decide whether and where to send it.
 **General Settings -> Logs**. The tab has a **Log viewer** (the latest lines of Courier's log, with credentials, names, addresses and
 similar details removed) and a **Support bundle** card with a button that downloads the .zip. Only administrators can use it.
 
+<img src="https://courier.rsjsoftware.com/img/docs/support-bundle-logs.webp" alt="General Settings, Logs: the Support bundle card, with a warning to review the file before sharing it and the Collect logs for support button." width="1200" height="277" />
+
 ## What is in it
 
 - **manifest.json** -- what is in the bundle and when it was made.

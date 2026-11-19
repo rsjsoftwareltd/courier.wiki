@@ -24,6 +24,8 @@ Sending**.
    when you open the preview.
 4. **Preview and send.** Nothing is sent from this form. The preview does the sending.
 
+<img src="https://courier.rsjsoftware.com/img/docs/sending-a-notice-new-notice.webp" alt="Courier's New notice form: step 1, Who should see it, with the computers grouped by room and LAB1 chosen, and the live preview of the notice beside it." width="1200" height="602" />
+
 The form keeps what you have written if you go to another page and back. **Start from a template** (when your administrator
 has made some) fills in the title, message and expiry; you can change anything before you preview, and it asks before replacing
 text you have already written. A template with **blanks** shows a short form instead (a date, a room, a choice from a
@@ -31,6 +33,8 @@ list...): fill it in and the notice is written for you, shown under the form as 
 words by hand** (it asks first) turns it into an ordinary notice. Who receives it is still chosen below, as always.
 
 ## The preview
+
+<img src="https://courier.rsjsoftware.com/img/docs/sending-a-notice-preview.webp" alt="Courier's Preview the notice window: the notice as the computer will show it, which computers it goes to, the time it closes, and the Back to editing and Send buttons." width="1168" height="1292" />
 
 The preview dialog shows:
 
@@ -59,6 +63,8 @@ same notice twice by accident is prevented: repeating a send carries the same re
 After you send, you land on the notice's **Results** page: its text, six counts, and a row for every copy handed out, with the
 time of each step.
 
+<img src="https://courier.rsjsoftware.com/img/docs/sending-a-notice-results.webp" alt="A notice's Results page: when and by whom it was sent, the Withdraw this notice card, which computers have shown it, and a warning that one has not." width="1200" height="944" />
+
 | State | What it means |
 |---|---|
 | Waiting | Not collected by the computer yet |
@@ -82,6 +88,8 @@ acknowledged"), when it expires and who sent it. A row opens that notice's Resul
 senders see their own. **Download CSV** saves that same list, so it holds at most the newest 100, never the older ones; when
 it is cut off, the file says so. Older notices are not shown or exported, but they are kept for the period the school chose, a year by
 default, and deleted once a day after that -- see Settings below.
+
+<img src="https://courier.rsjsoftware.com/img/docs/sending-a-notice-history.webp" alt="Courier's History page: the notices that are live now, each with how many computers it went to, how many pressed OK, its status and when it expires." width="1200" height="520" />
 
 ## Settings an administrator can use
 

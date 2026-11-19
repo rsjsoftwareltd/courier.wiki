@@ -15,11 +15,15 @@ serves Courier and the RSJ products beside it, so a computer that already runs G
 - **Find computers in Active Directory.** **Run AD discovery** searches the directory with the read-only account saved under **Message
   Settings -> Directory** (only your OUs if you limited Courier to them; computers not signed in for 30 days are left out).
 
+<img src="https://courier.rsjsoftware.com/img/docs/agent-settings-deploy.webp" alt="Agent Settings, Deploy: the connection secret, the steps the deploy script takes, the server address box, the Download deploy script button and the warning to treat the script like a password." width="1200" height="642" />
+
 ## Devices
 
 The **Registered** list is the computers that have the RSJ Agent and have checked in: who is signed in, whether Courier is installed,
 when each was last seen and whether it is online. **Send a notice** sits beside each, and **Reset computer key** gives a rebuilt computer
 a new key at its next check-in. A search box, a page size and **Refresh** help with a long list.
+
+<img src="https://courier.rsjsoftware.com/img/docs/agent-settings-devices.webp" alt="Agent Settings, Devices: the Registered list of computers that have the RSJ Agent, with who is signed in, whether Courier is installed and when each was last seen." width="1200" height="622" />
 
 The other lists are what discovery found that has no RSJ Agent yet: **Unregistered**, **Unreachable** (a push could not reach it, with the
 reason) and **Excluded** (left out on purpose; **Restore** puts it back). Tick computers and choose **Deploy selected** to **push** the RSJ

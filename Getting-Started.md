@@ -75,6 +75,8 @@ That is for recovery only, and it refuses to replace an account that exists.
 3. For many computers, add the same script as a Group Policy computer startup script (the Deploy tab shows the steps), or run
    it with your deployment tool.
 
+<img src="https://courier.rsjsoftware.com/img/docs/agent-settings-deploy.webp" alt="Agent Settings, Deploy: the connection secret, the steps the deploy script takes, the server address box, the Download deploy script button and the warning to treat the script like a password." width="1200" height="642" />
+
 Already have the RSJ Agent from Groundskeeper or Caretaker? `Enrol-Courier.ps1` (in the Courier program folder) adds Courier to it
 without reinstalling, as before.
 
@@ -97,6 +99,8 @@ touched. **Remove Courier** on the same tab takes the module off a computer agai
    the bottom of the preview (its label says how many computers it goes to).
 5. You land on the notice's **Results** page. On the computer, the notice appears in its own window; the person acknowledges it
    to close it. Results shows each step as it happens.
+
+<img src="https://courier.rsjsoftware.com/img/docs/sending-a-notice-new-notice.webp" alt="Courier's New notice form: step 1, Who should see it, with the computers grouped by room and LAB1 chosen, and the live preview of the notice beside it." width="1200" height="602" />
 
 The [Sending a notice](Sending-a-Notice) page explains everything on that form, and [Audiences](Audiences) explains sending to
 people.

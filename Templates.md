@@ -13,9 +13,13 @@ A template is never a notice: nothing is sent from it, and a person always previ
 - **Notice title** and **Message** -- the words people will see.
 - **Default expiry** (optional) -- one of the lengths on New notice, or "No default", in which case the form keeps its own.
 
+<img src="https://courier.rsjsoftware.com/img/docs/templates-list.webp" alt="Message Settings, Templates: the saved templates, and the form to add one with a name, a title, the wording and its blanks." width="1200" height="722" />
+
 The Templates tab lists each template with its title, how many blanks it has and its default expiry.
 
 ## Blanks
+
+<img src="https://courier.rsjsoftware.com/img/docs/templates-blanks.webp" alt="The New notice form after choosing a template: the blanks (subject, date, room and reason) to fill in, and the live preview of the finished notice." width="1200" height="722" />
 
 A **blank** is a gap that the person sending fills in, such as a date, a room or a reason. Under **Blanks in this template**, add up to
 10 blanks. For each one choose a **kind**:

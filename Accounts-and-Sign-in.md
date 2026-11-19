@@ -21,6 +21,8 @@ Courier will not let you remove, disable or demote the last administrator, so th
 **General Settings -> Users** lets an administrator add accounts, change a role, **Reset password**, **Disable** or **Remove** an account.
 A password reset, a disable or a removal signs that person out everywhere at once.
 
+<img src="https://courier.rsjsoftware.com/img/docs/accounts-and-sign-in-users.webp" alt="General Settings, Users: the Administrator and Sender roles, and the list of accounts with their sending limits, Priority permission, status and two-factor state." width="1200" height="577" />
+
 Everyone can change their own password under **General Settings -> Users** (the **Change your password** form at the foot of the page);
 it asks for the current one first and keeps only the session in use. Passwords are at least ten characters.
 

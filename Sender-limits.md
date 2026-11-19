@@ -14,9 +14,13 @@ the audiences an administrator gives them, see only their own history, and can b
 - **Limit how many notices each sender can send in a day** -- switched **off** unless the school switches it on. The count is from
   midnight, server time.
 
+<img src="https://courier.rsjsoftware.com/img/docs/sender-limits-school-wide.webp" alt="Message Settings, Sending: the school-wide limits on how many computers or people a notice may reach and how many a sender may send each day." width="1200" height="422" />
+
 Administrators are never asked to confirm and are never limited.
 
 ## One sender at a time: General Settings -> Users
+
+<img src="https://courier.rsjsoftware.com/img/docs/sender-limits-per-sender.webp" alt="The Sending limits window for one sender: the most notices a day and the most computers or people in one notice, with Cancel and Save limits." width="1168" height="780" />
 
 Each sender has a **Limits** button. It sets:
 
