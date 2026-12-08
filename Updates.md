@@ -51,4 +51,5 @@ hand** as above. When Courier's updates come from the public Releases page the t
 ## What it contacts
 
 Checking for and downloading updates is the only time Courier contacts the internet, and only when you ask it to or turn
-automatic updates on. Courier sends nothing about you to RSJ Software.
+automatic updates on, unless you ask for a free RSJ key or add one (see [Getting Started](Getting-Started)). Courier sends nothing about you to RSJ
+Software unless you ask for a free RSJ key or add one.

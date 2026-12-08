@@ -4,8 +4,8 @@ Courier is self-hosted: it runs on a Windows Server on your own network, and the
 Nothing needs to be reachable from the internet.
 
 > **The quick version:** allow **inbound TCP 8445** to the Courier server, from the computers that should show notices. That is
-> the only port Courier listens on. Everything else is outbound from the server, and only for updates and, if you set it up, your
-> own Active Directory (see below).
+> the only port Courier listens on. Everything else is outbound from the server, and only for updates, if you set it up your
+> own Active Directory, and, only if you ask for or add an RSJ key, calls to RSJ's licence server (see below).
 
 ## What talks to what
 
@@ -19,7 +19,10 @@ Nothing needs to be reachable from the internet.
 - **The Courier server -> your Active Directory**, only if you set up a directory account for group audiences (see
   [Audiences](Audiences)). It connects to the domain controller you name, or finds one, and only reads.
 - **The Courier server -> GitHub**, only for updates, and only when an administrator asks or has turned on automatic updates
-  (see [Updates](Updates)). Courier sends nothing about you to RSJ Software.
+  (see [Updates](Updates)). Courier sends nothing about you to RSJ Software unless you ask for a free RSJ key or add one (see
+  [Getting Started](Getting-Started)); while a free-key request waits it contacts RSJ's licence server, `api.rsjsoftware.com`,
+  about once an hour, and with a key, once a day. The page itself also asks `api.rsjsoftware.com` to look up your school when
+  you ask for a key.
 
 ## The Windows Firewall rule
 

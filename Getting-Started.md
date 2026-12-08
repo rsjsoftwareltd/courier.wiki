@@ -63,6 +63,13 @@ computers talk to Courier over the same port.
 If every account is ever lost, run `Courier.exe --setup-admin` from an elevated prompt in the program folder on the server.
 That is for recovery only, and it refuses to replace an account that exists.
 
+**Optional: get your free RSJ key.** An administrator sees a **Get your free key** banner on the main page (New notice) until a key is
+added; you can ignore it. If you ask for a key there, Courier sends RSJ the request form you fill in, and the key is saved for you when
+it is approved. To add a key you already have, go to **General Settings -> About -> Licence key**. Courier works fully without a
+key, and with no key and no request it sends nothing to RSJ. A key from any RSJ product (Groundskeeper or Caretaker, including the free Community
+key) is accepted. With one, once a day Courier tells RSJ the key, Courier's version, a random ID for this server and your school's
+name, so that RSJ knows which school uses Courier. Nothing about your computers, people or notices is sent.
+
 ## Step 4 -- Put the RSJ Agent on a computer
 
 1. In the console, open **Agent Settings** (under Configuration, on the **Deploy** tab) and find **Deploy the RSJ Agent**. Enter the server's name as your computers reach it and
