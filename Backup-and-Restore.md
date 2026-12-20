@@ -33,9 +33,11 @@ able to read that folder. The page says so when the folder is on the same drive 
 
 ## Restoring from a nightly backup
 
-1. Open **General Settings -> Backup**, find the backup in the list and press **Restore...**.
-2. Read what will be lost: everything recorded after that backup was taken. Type `RESTORE` and press **Prepare restore**. Nothing
-   changes yet; Courier has checked the backup and set a copy beside the live database.
+1. Open **General Settings -> Backup**, find the backup in the list and press **Restore…**.
+2. Read what will be lost: everything recorded after that backup was taken. Type `RESTORE`, type your own password again (and the
+   code from your authenticator app, if you use two-factor) and press **Prepare the restore**. Nothing
+   changes yet; Courier has checked the backup and set a copy beside the live database. The restore is written to the sign-in
+   and change log.
 3. Restart the **Courier** service in Services (or restart the server), within 60 minutes. Courier does not restart itself. The
    restore is applied as the service starts, before anything uses the database. A restore that was not applied within the hour is
    abandoned, so it cannot surprise anyone on a later restart; the page says so.
