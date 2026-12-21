@@ -21,13 +21,11 @@ the program files and starts it again. Your data folder is not touched. Take a c
   published with the release, and hand it to you to run yourself.
 - **Update now** -- do the same, then run the installer for you. The Courier service restarts for a minute or two and the page
   reconnects by itself. **Recent updates** lists every result, including a failed one and why.
-- **Allow automatic updates** -- off unless you turn it on. Courier then looks for a newer version as often as **Check for updates**
-  says (Daily: once a night, at 03:00 or when your install hours open; Weekly: the same, on Mondays; Hourly: on the hour) and installs
-  it by itself, once per version. While it is off, Courier does not look by itself.
+- **Allow automatic updates** -- off unless you turn it on. Once a night, at 03:00, Courier looks for a newer version and installs
+  it by itself, once per version.
 - **Install updates automatically only between** (Advanced: turn on Show advanced settings first) -- two times on the server's clock, for example 18:00 and 07:00 (the window may
-  cross midnight). An update found outside the window waits, Courier says so once in its log, and it installs inside the window:
-  while it waits, Courier looks again every 15 minutes inside the window. Leave both blank to install between 03:00 and 04:00.
-  **Update now** ignores the window.
+  cross midnight). An update found outside the window waits and installs at the first check inside it; with a window set, Courier
+  checks every 15 minutes. Leave both blank to install as soon as an update is found. **Update now** ignores the window.
 
 A few settings on this tab, and the sign-in length on the Users tab, are tagged **Advanced**. A new Courier hides them; **General Settings -> About -> Show advanced settings** shows them. A setting changed from its usual value is always shown, whichever way that switch is set. Hiding a setting never turns it off.
 
